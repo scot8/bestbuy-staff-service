@@ -1,23 +1,23 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: staff-service
+  name: bestbuy-staff-service
   labels:
-    app: staff-service
+    app: bestbuy-staff-service
 spec:
   replicas: 1  # Number of desired pods
   selector:
     matchLabels:
-      app: staff-service
+      app: bestbuy-staff-service
   template:
     metadata:
       labels:
-        app: staff-service
+        app: bestbuy-staff-service
     spec:
       nodeSelector:
         "kubernetes.io/os": linux
       containers:
-      - name: staff-service-container
+      - name: bestbuy-staff-service-container
         image: scottx18/bestbuy-staff-service:latest # Replace with your Docker Hub image
         ports:
         - containerPort: 5000
@@ -37,11 +37,11 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: staff-service
+  name: bestbuy-staff-service
 spec:
   type: LoadBalancer
   selector:
-    app: staff-service
+    app: bestbuy-staff-service
   ports:
   - protocol: TCP
     port: 80           # External port
