@@ -1,0 +1,48 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: staff-service
+  labels:
+    app: staff-service
+spec:
+  replicas: 1  # Number of desired pods
+  selector:
+    matchLabels:
+      app: staff-service
+  template:
+    metadata:
+      labels:
+        app: staff-service
+    spec:
+      nodeSelector:
+        "kubernetes.io/os": linux
+      containers:
+      - name: staff-service-container
+        image: scottx18/bestbuy-staff-service:latest # Replace with your Docker Hub image
+        ports:
+        - containerPort: 5000
+        resources:
+          limits:
+            memory: "512Mi"
+            cpu: "500m"
+          requests:
+            memory: "256Mi"
+            cpu: "250m"
+        env: # Environment variables for Flask
+        - name: FLASK_ENV
+          value: "production"
+        - name: FLASK_APP
+          value: "app.py"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: staff-service
+spec:
+  type: LoadBalancer
+  selector:
+    app: staff-service
+  ports:
+  - protocol: TCP
+    port: 80           # External port
+    targetPort: 5000   # Flask app's internal port
