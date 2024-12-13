@@ -180,12 +180,15 @@ The **Staff-Service Microservice** is a lightweight RESTful API designed to mana
 1. Trigger the workflow by pushing changes to the repository.
 2. Monitor the workflow progress on GitHub Actions.
 
----
+## Additional Links
+- Docker Hub Image: [https://hub.docker.com/repository/docker/scottx18/bestbuy-staff-service/general]
+- GitHub Repository: [https://github.com/scot8/bestbuy-staff-service]
 
-## Author
-Rohan Scott
+##Screenshots
 
----
+![Capture](https://github.com/user-attachments/assets/72f97dbd-f140-4746-a6a6-a5062d5fa674)
+![Capture2](https://github.com/user-attachments/assets/f424a18d-c397-451e-be39-baa52c14a026)
+![Capture3](https://github.com/user-attachments/assets/d9bee67b-34db-4087-bcf1-e4bd532b4597)
+![Capture4](https://github.com/user-attachments/assets/70897d04-1c10-43fd-961e-318b8a6a5819)
 
-Commit Message: "Adding README.md"
 
