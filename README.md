@@ -181,7 +181,7 @@ The **Staff-Service Microservice** is a lightweight RESTful API designed to mana
 2. Monitor the workflow progress on GitHub Actions.
 
 ## Additional Links
-- Docker Hub Image: [https://hub.docker.com/repository/docker/scottx18/bestbuy-staff-service/general]
+- Docker Hub Image: [https://hub.docker.com/r/scottx18/bestbuy-staff-service]
 - GitHub Repository: [https://github.com/scot8/bestbuy-staff-service]
 
 ##Screenshots
