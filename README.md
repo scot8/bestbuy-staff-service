@@ -182,7 +182,7 @@ The **Staff-Service Microservice** is a lightweight RESTful API designed to mana
 
 ## Additional Links
 - Docker Hub Image: [https://hub.docker.com/repository/docker/scottx18/bestbuy-staff-service/general]
-- GitHub Repository: [[Your GitHub Repository URL](https://github.com/scot8/bestbuy-staff-service)]
+- GitHub Repository: [https://github.com/scot8/bestbuy-staff-service]
 
 ##Screenshots
 
